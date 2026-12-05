@@ -56,12 +56,12 @@ The page cites the ASPE review and notes that these findings come from the rando
 
 ## Contact
 
-There is no contact page. **Email links are currently disabled:** the address **beth.campbell01@gmail.com** and the “Email Beth” labels remain as plain text, with no `mailto:` links or JSON-LD email. To re-enable contact, add `href="mailto:beth.campbell01@gmail.com"` to the header Contact link, the nav-note address, and each call-to-action button, and restore the `email` field in the home JSON-LD.
+There is no contact page. The **Contact** link in the header and every “Email Beth” button open an email to **beth@doula.boats**. Inquiries should include a **name**, **location**, and **due date**; replies are described as within 24 hours. The address also appears in the home JSON-LD.
 
 ## Preview locally
 
 ```bash
-cd source
+cd docs
 python3 -m http.server 8000
 ```
 
@@ -94,8 +94,8 @@ Resized and compressed for web. Confirm permission to publish before launch.
 Plain static site — upload the folder to any host.
 
 - **Netlify / Vercel / Cloudflare Pages:** connect the folder or repo; no build command; publish directory is the project root.
-- **GitHub Pages:** push the repository and enable Pages (Settings → Pages → Deploy from a branch → `main` / `/source`). The included `CNAME` file already contains `doula.boats`; enter the same domain under Custom domain and enable **Enforce HTTPS**. Add these DNS records at your registrar for the apex domain: A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and AAAA records to `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`. For `www`, add a CNAME to `<username>.github.io`. The empty `.nojekyll` file stops Jekyll from processing the site.
-- **Traditional hosting:** upload the contents of `source/`.
+- **GitHub Pages:** push the repository and enable Pages (Settings → Pages → Deploy from a branch → `main` / `/docs`). The included `CNAME` file already contains `doula.boats`; enter the same domain under Custom domain and enable **Enforce HTTPS**. Add these DNS records at your registrar for the apex domain: A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and AAAA records to `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`. For `www`, add a CNAME to `<username>.github.io`. The empty `.nojekyll` file stops Jekyll from processing the site.
+- **Traditional hosting:** upload the contents of `docs/`.
 
 `robots.txt` and `sitemap.xml` reference `https://doula.boats`. Update them if the domain changes.
 
@@ -112,12 +112,12 @@ Each page has a unique title, meta description, canonical URL, Open Graph tags, 
 
 ## File map
 
-`source/` is the publish directory. `WEBSITE.md` stays outside it so internal notes are not served.
+`docs/` is the publish directory. `WEBSITE.md` stays outside it so internal notes are not served.
 
 ```
 .
 ├── WEBSITE.md
-└── source/
+└── docs/
     ├── index.html
     ├── about.html
     ├── services.html
