@@ -61,6 +61,7 @@ There is no contact page. **Email links are currently disabled:** the address **
 ## Preview locally
 
 ```bash
+cd source
 python3 -m http.server 8000
 ```
 
@@ -93,8 +94,8 @@ Resized and compressed for web. Confirm permission to publish before launch.
 Plain static site — upload the folder to any host.
 
 - **Netlify / Vercel / Cloudflare Pages:** connect the folder or repo; no build command; publish directory is the project root.
-- **GitHub Pages:** push the contents of this folder to the repository root and enable Pages (Settings → Pages → Deploy from a branch → `main` / root). The included `CNAME` file already contains `doula.boats`; enter the same domain under Custom domain and enable **Enforce HTTPS**. Add these DNS records at your registrar for the apex domain: A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and AAAA records to `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`. For `www`, add a CNAME to `<username>.github.io`. The empty `.nojekyll` file stops Jekyll from processing the site.
-- **Traditional hosting:** upload all HTML, `assets/`, `css/`, `js/`, `robots.txt`, and `sitemap.xml`.
+- **GitHub Pages:** push the repository and enable Pages (Settings → Pages → Deploy from a branch → `main` / `/source`). The included `CNAME` file already contains `doula.boats`; enter the same domain under Custom domain and enable **Enforce HTTPS**. Add these DNS records at your registrar for the apex domain: A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and AAAA records to `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`. For `www`, add a CNAME to `<username>.github.io`. The empty `.nojekyll` file stops Jekyll from processing the site.
+- **Traditional hosting:** upload the contents of `source/`.
 
 `robots.txt` and `sitemap.xml` reference `https://doula.boats`. Update them if the domain changes.
 
@@ -111,29 +112,31 @@ Each page has a unique title, meta description, canonical URL, Open Graph tags, 
 
 ## File map
 
+`source/` is the publish directory. `WEBSITE.md` stays outside it so internal notes are not served.
+
 ```
 .
-├── index.html
-├── about.html
-├── services.html
-├── resources.html
-├── 404.html
-├── robots.txt
-├── sitemap.xml
-├── CNAME
 ├── WEBSITE.md
-├── css/styles.css
-├── js/main.js
-└── assets/
-    ├── favicon.svg
-    ├── hero.svg
-    ├── beth-street.jpg
-    ├── beth-portrait.jpg
-    ├── beth-dog-kiss.jpg
-    ├── pregnant-bill-of-rights.jpg
-    └── og-image.jpg
 └── source/
-    └── pregnant-bill-of-rights.jpg
+    ├── index.html
+    ├── about.html
+    ├── services.html
+    ├── resources.html
+    ├── 404.html
+    ├── robots.txt
+    ├── sitemap.xml
+    ├── CNAME
+    ├── .nojekyll
+    ├── css/styles.css
+    ├── js/main.js
+    └── assets/
+        ├── favicon.svg
+        ├── hero.svg
+        ├── beth-street.jpg
+        ├── beth-portrait.jpg
+        ├── beth-dog-kiss.jpg
+        ├── pregnant-bill-of-rights.jpg
+        └── og-image.jpg
 ```
 
 ## Credits
