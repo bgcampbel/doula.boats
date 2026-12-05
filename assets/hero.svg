@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A quiet dawn over the ocean with a small sailboat on the horizon">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2429"/>
+      <stop offset=".42" stop-color="#224a50"/>
+      <stop offset=".7" stop-color="#547d7d"/>
+      <stop offset=".86" stop-color="#a9b6a7"/>
+      <stop offset="1" stop-color="#e3cfae"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f4e4c4" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#f0dcb6" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f0dcb6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b5559"/>
+      <stop offset=".55" stop-color="#173b40"/>
+      <stop offset="1" stop-color="#0d292e"/>
+    </linearGradient>
+    <linearGradient id="sail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6ead4"/>
+      <stop offset="1" stop-color="#d8c4a4"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+
+  <!-- sun and haze -->
+  <circle cx="1120" cy="560" r="430" fill="url(#sunGlow)"/>
+  <circle cx="1120" cy="560" r="118" fill="#f2e2c3" opacity=".85"/>
+  <circle cx="1120" cy="560" r="118" fill="none" stroke="#f7ecd6" stroke-opacity=".35" stroke-width="2"/>
+  <ellipse cx="1120" cy="676" rx="210" ry="16" fill="#f0d9b3" opacity=".35" filter="url(#soft)"/>
+
+  <!-- distant gulls -->
+  <g fill="none" stroke="#0e2a2f" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round">
+    <path d="M328 286 q11 -10 22 0 q11 -10 22 0"/>
+    <path d="M402 238 q8 -8 17 0 q8 -8 17 0"/>
+    <path d="M732 190 q7 -7 14 0 q7 -7 14 0"/>
+  </g>
+
+  <!-- horizon and sea layers -->
+  <path d="M0 642 C 210 632 340 654 520 648 C 720 641 880 626 1120 640 C 1310 651 1460 650 1600 640 L1600 1000 L0 1000 Z" fill="url(#seaDeep)"/>
+  <path d="M0 690 C 190 664 300 712 500 700 C 690 689 840 660 1050 676 C 1250 691 1430 714 1600 692 L1600 1000 L0 1000 Z" fill="#205055" opacity=".8"/>
+  <path d="M0 764 C 220 736 340 788 560 772 C 800 754 940 724 1160 748 C 1350 769 1480 792 1600 770 L1600 1000 L0 1000 Z" fill="#193f45" opacity=".85"/>
+  <path d="M0 858 C 250 830 390 884 610 868 C 850 850 1010 820 1230 848 C 1400 869 1520 886 1600 872 L1600 1000 L0 1000 Z" fill="#102f34"/>
+
+  <!-- light path on water -->
+  <g fill="#f2dfbd" opacity=".34">
+    <ellipse cx="1118" cy="706" rx="132" ry="3.5"/>
+    <ellipse cx="1118" cy="728" rx="88" ry="3" opacity=".8"/>
+    <ellipse cx="1118" cy="750" rx="118" ry="2.6" opacity=".6"/>
+    <ellipse cx="1118" cy="776" rx="66" ry="2.4" opacity=".5"/>
+    <ellipse cx="1118" cy="806" rx="94" ry="2" opacity=".35"/>
+    <ellipse cx="1118" cy="842" rx="48" ry="1.8" opacity=".3"/>
+  </g>
+
+  <!-- sailboat -->
+  <g>
+    <!-- mast -->
+    <path d="M1032 512 L1032 646" stroke="#122f34" stroke-width="3"/>
+    <!-- main sail -->
+    <path d="M1036 520 L1036 636 L1152 636 Z" fill="url(#sail)" opacity=".93"/>
+    <path d="M1036 520 L1036 636 L1152 636" fill="none" stroke="#b9a483" stroke-opacity=".5" stroke-width="1.2"/>
+    <!-- jib sail -->
+    <path d="M1028 548 L1028 636 L948 636 Z" fill="#e8d7ba" opacity=".8"/>
+    <!-- flag -->
+    <path d="M1032 512 L1062 518 L1032 526 Z" fill="#b4644b"/>
+    <!-- hull -->
+    <path d="M906 640 Q1018 672 1160 636 L1144 658 Q1030 684 918 660 Z" fill="#0f2c31"/>
+    <path d="M926 646 Q1024 668 1136 643" fill="none" stroke="#e6d3b2" stroke-opacity=".5" stroke-width="1.4"/>
+    <!-- reflection -->
+    <g opacity=".16" fill="#e6d3b2">
+      <path d="M1032 668 L1134 706 L1032 700 Z"/>
+      <path d="M1010 700 L1088 730 L1010 726 Z"/>
+      <path d="M986 730 L1052 756 L986 752 Z"/>
+    </g>
+  </g>
+
+  <!-- foreground reeds / subtle shore on the right -->
+  <g stroke="#0a2226" stroke-opacity=".85" fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M1502 1000 C 1500 918 1512 862 1528 806"/>
+    <path d="M1524 1000 C 1528 934 1540 886 1558 844"/>
+    <path d="M1546 1000 C 1552 944 1564 906 1584 872"/>
+    <path d="M1570 1000 C 1578 956 1590 924 1600 906"/>
+  </g>
+  <g fill="#0a2226" opacity=".85">
+    <ellipse cx="1528" cy="802" rx="5" ry="13" transform="rotate(8 1528 802)"/>
+    <ellipse cx="1559" cy="840" rx="5" ry="12" transform="rotate(10 1559 840)"/>
+    <ellipse cx="1585" cy="868" rx="4" ry="11" transform="rotate(14 1585 868)"/>
+  </g>
+
+  <!-- film grain -->
+  <rect width="1600" height="1000" filter="url(#grain)" opacity=".5" style="mix-blend-mode:soft-light"/>
+
+  <!-- vignette -->
+  <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+    <stop offset=".55" stop-color="#082025" stop-opacity="0"/>
+    <stop offset="1" stop-color="#082025" stop-opacity=".38"/>
+  </radialGradient>
+  <rect width="1600" height="1000" fill="url(#vignette)"/>
+</svg>
