@@ -56,7 +56,7 @@ The page cites the ASPE review and notes that these findings come from the rando
 
 ## Contact
 
-There is no contact page. The **Contact** link in the header opens an email to **beth.campbell01@gmail.com**, and every “Email Beth” button is a `mailto:` link. Inquiries should include a **name**, **location**, and **due date**; replies are described as within 24 hours. To change the address, update the header links, the call-to-action buttons, the home JSON-LD, and the nav-note on every page.
+There is no contact page. **Email links are currently disabled:** the address **beth.campbell01@gmail.com** and the “Email Beth” labels remain as plain text, with no `mailto:` links or JSON-LD email. To re-enable contact, add `href="mailto:beth.campbell01@gmail.com"` to the header Contact link, the nav-note address, and each call-to-action button, and restore the `email` field in the home JSON-LD.
 
 ## Preview locally
 
