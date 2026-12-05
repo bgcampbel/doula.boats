@@ -93,7 +93,7 @@ Resized and compressed for web. Confirm permission to publish before launch.
 Plain static site — upload the folder to any host.
 
 - **Netlify / Vercel / Cloudflare Pages:** connect the folder or repo; no build command; publish directory is the project root.
-- **GitHub Pages:** push the files and enable Pages; the included `CNAME` file (`doula.boats`) configures the custom domain.
+- **GitHub Pages:** push the contents of this folder to the repository root and enable Pages (Settings → Pages → Deploy from a branch → `main` / root). The included `CNAME` file already contains `doula.boats`; enter the same domain under Custom domain and enable **Enforce HTTPS**. Add these DNS records at your registrar for the apex domain: A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and AAAA records to `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`. For `www`, add a CNAME to `<username>.github.io`. The empty `.nojekyll` file stops Jekyll from processing the site.
 - **Traditional hosting:** upload all HTML, `assets/`, `css/`, `js/`, `robots.txt`, and `sitemap.xml`.
 
 `robots.txt` and `sitemap.xml` reference `https://doula.boats`. Update them if the domain changes.
