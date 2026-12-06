@@ -6,7 +6,7 @@ A static, four-page website for **Beth Campbell**, a birth doula serving Alleghe
 
 | File | Purpose |
 |---|---|
-| `index.html` | Home — hero, Matthew 8:26 verse, “What is a birth doula?”, what a doula can do, impact statistics, values, about preview, contact call-to-action |
+| `index.html` | Home — hero, “What is a birth doula?”, what a doula can do, impact statistics, values, about preview, contact call-to-action |
 | `about.html` | About Beth — bio, the one credential, values, personal note |
 | `services.html` | The single package, how it works, FAQ |
 | `resources.html` | Evidence links, childbirth and parenting classes, reproductive justice resources, Allegheny County family support, crisis lines, patient rights document |
