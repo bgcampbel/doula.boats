@@ -1852,3 +1852,6 @@ body.nav-open .nav-toggle { color: var(--ink); }
   border-radius: 50%;
   background: var(--gold);
 }
+
+/* Spacing between the doula-roles list and the evidence list */
+.stat-list + .stat-heading { margin-top: clamp(40px, 5vw, 56px); }
