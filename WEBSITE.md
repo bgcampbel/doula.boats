@@ -43,7 +43,7 @@ Beth’s values section is grounded in **reproductive justice** — the right to
 
 The “What is a birth doula?” section uses the ASPE evidence review:
 
-- Knocke K, Chappel A, Sugar S, De Lew N, Sommers BD. *Doula Care and Maternal Health: An Evidence Review.* Issue Brief No. HP-2022-24. Office of the Assistant Secretary for Planning and Evaluation, U.S. Department of Health and Human Services. December 2022. <https://aspe.hhs.gov/reports/doula-care-maternal-health>
+- Knocke K, Chappel A, Sugar S, De Lew N, Sommers BD. *Doula Care and Maternal Health: An Evidence Review.* Issue Brief No. HP-2022-24. Office of the Assistant Secretary for Planning and Evaluation, U.S. Department of Health and Human Services. December 2022. <https://aspe.hhs.gov/reports/doula-care>
 
 The four claims used on the site:
 
